@@ -238,6 +238,7 @@ exclude:
   - sfn2026/ # prebuilt Slidev deck, copied as-is by the deploy workflow
   - sfn2026-with-notes/ # same deck with speaker notes and appendix; unlisted, copied as-is
   - comisiones-biologia/ # static page, unlisted, copied as-is
+  - catedra-bio08/ # prebuilt Slidev deck, unlisted, copied as-is
   - requirements.txt
 keep_files:
   - CNAME

@@ -110,6 +110,7 @@ jobs:
           cp -r sfn2026 _site/sfn2026
           cp -r sfn2026-with-notes _site/sfn2026-with-notes
           cp -r comisiones-biologia _site/comisiones-biologia
+          cp -r catedra-bio08 _site/catedra-bio08
       - name: Deploy 🚀
         if: github.event_name != 'pull_request'
         uses: JamesIves/github-pages-deploy-action@v4
