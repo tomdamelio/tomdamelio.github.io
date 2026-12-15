@@ -32,9 +32,9 @@ Most of my effort goes into that second half: whether we are measuring the emoti
 
 The clearest case is time. Emotion moves, but most data records a single rating collected after the fact, which throws away exactly the part I care about: how affective states rise, shift and decay. I model those dynamics, and I perturb them with immersive VR or psychedelic drugs to test what our measures are really following.
 
-That mix of psychology and modelling is where I trained: a BSc in Psychology and an MSc in Data Science at the University of Buenos Aires, and an MSc in Cognitive Science at the École Normale Supérieure (Cogmaster, Paris), followed by research stays at INRIA (Paris, France), Telefónica (Spain) and Aarhus University (Denmark).
+That mix of psychology and modelling is where I trained: a BSc in Psychology and an MSc in Data Science at the University of Buenos Aires, and an MSc in Cognitive Science at the École Normale Supérieure (Cogmaster, Paris), followed by a research internship at INRIA (Paris, France) and research stays at Telefónica (Spain) and Aarhus University (Denmark).
 
-I teach as well, as Professor of Biology (Neuroscience) at the University of Buenos Aires and Professor of Data Analysis in the MSc in Behavioural Science at Universidad de San Andrés.
+I teach as well, as Lecturer in Biology (Neuroscience) at the University of Buenos Aires and Lecturer in Data Analysis in the MSc in Behavioural Science at Universidad de San Andrés.
 
 I also co-founded [NeuroTransmitiendo](https://neurotransmitiendo.org/?lang=en), a Latin American nonprofit for neuroscience communication and education in Spanish, and [NeuroTechX Buenos Aires](https://neurotechx.com/), the local chapter of the world's largest neurotechnology community.
 
